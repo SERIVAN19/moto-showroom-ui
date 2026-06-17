@@ -1,0 +1,13 @@
+.productos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.producto {
+    width: 25%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}

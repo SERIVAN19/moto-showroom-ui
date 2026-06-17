@@ -1,0 +1,14 @@
+<h1>Nuestros Productos</h1>
+<img src="/img/banner1.jpg" alt="Imagen de inicio" class="img-fluid">
+
+<section class="productos"> 
+    @for (item of products; track item.id) {
+        <article class="producto">
+            <img src="{{item.imageUrl}}" alt="{{item.name}}" class="img-producto">
+            <h2>{{item.name}}</h2>
+            <p>{{item.description}}</p>
+            <p class="precio">Precio: ${{item.price}}</p>
+        </article>
+
+    }
+</section>
